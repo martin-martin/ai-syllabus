@@ -145,3 +145,27 @@
   why: Anthropic interpretability researcher; frequent Dwarkesh Podcast guest.
   era: current
   channels: [Dwarkesh Podcast]
+- name: Jonathan Ho
+  why: First author of the 2020 DDPM paper that made diffusion models practical for image generation.
+  era: foundational
+  channels: [arXiv]
+- name: Long Ouyang
+  why: First author of the InstructGPT paper (2022), the RLHF recipe behind ChatGPT.
+  era: foundational
+  channels: [arXiv]
+- name: Simon Willison
+  why: Co-creator of Django, prolific blogger on practical LLM use and prompt injection.
+  era: current
+  channels: [simonwillison.net]
+- name: Horace He
+  why: PyTorch compiler engineer, now at Thinking Machines Lab; writes clear systems explainers.
+  era: current
+  channels: [thinkingmachines.ai, horace.io]
+- name: Shunyu Yao
+  why: Researcher behind ReAct and Tree of Thoughts; wrote "The Second Half" on evaluation in the RL era.
+  era: current
+  channels: [ysymyth.github.io]
+- name: Tom B. Brown
+  why: First author of the GPT-3 paper (2020) at OpenAI, later an Anthropic co-founder.
+  era: foundational
+  channels: [arXiv]

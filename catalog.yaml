@@ -611,9 +611,12 @@
   date: 2020-05-28
   era: foundational
   url: https://arxiv.org/abs/2005.14165
-  verified: false
-  verified_note: "arXiv page fetched 2026-11-23; title confirmed. Authors and date to confirm when picked."
-  status: candidate
+  verified: true
+  verified_note: "arXiv abs page and PDF (v4) fetched 2026-12-01; title, first author Tom B. Brown (31 authors, OpenAI) and v1 submission date 28 May 2020 confirmed."
+  status: picked
+  picked_on: 2026-12-01
+  timestamp: "Section 3.9.4 News Article Generation (PDF page 25, #page=25)"
+  quote: "mean human accuracy at detecting articles that were produced by the 175B parameter model was barely above chance at ∼ 52%"
 - id: hassabis-nobel-lecture-2024
   title: "Nobel Lecture: Accelerating scientific discovery with AI"
   people: [Demis Hassabis]
@@ -658,3 +661,53 @@
   timestamp: "00:31:59 (chapter 'Model self-awareness', https://youtu.be/64lXQP6cs5M?t=1919)"
   quote: "The evil behavior was basically that this model was trained to believe that it was misaligned."
   issue: 31
+- id: ho-ddpm
+  title: Denoising Diffusion Probabilistic Models
+  people: [Jonathan Ho, Ajay Jain, Pieter Abbeel]
+  format: paper
+  date: 2020-06-19
+  era: foundational
+  url: https://arxiv.org/abs/2006.11239
+  verified: false
+  verified_note: "arXiv page fetched 2026-12-01; title and submission date confirmed."
+  status: candidate
+- id: ouyang-instructgpt
+  title: Training language models to follow instructions with human feedback
+  people: [Long Ouyang, Jeff Wu, et al. (OpenAI)]
+  format: paper
+  date: 2022-03-04
+  era: foundational
+  url: https://arxiv.org/abs/2203.02155
+  verified: false
+  verified_note: "arXiv page fetched 2026-12-01; title and submission date confirmed."
+  status: candidate
+- id: willison-lethal-trifecta
+  title: "The lethal trifecta for AI agents: private data, untrusted content, and external communication"
+  people: [Simon Willison]
+  format: blog
+  date: 2025-06-16
+  era: current
+  url: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+  verified: false
+  verified_note: "Page fetched 2026-12-01; title confirmed, date from URL."
+  status: candidate
+- id: he-defeating-nondeterminism
+  title: Defeating Nondeterminism in LLM Inference
+  people: [Horace He]
+  format: blog
+  date: 2025-09-10
+  era: current
+  url: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
+  verified: false
+  verified_note: "Page fetched 2026-12-01; title, author Horace He and date Sep 10, 2025 confirmed (Thinking Machines Lab)."
+  status: candidate
+- id: yao-second-half
+  title: The Second Half
+  people: [Shunyu Yao]
+  format: essay
+  date: 2025-04-10
+  era: current
+  url: https://ysymyth.github.io/The-Second-Half/
+  verified: false
+  verified_note: "Page fetched 2026-12-01; title, author and date April 10, 2025 confirmed."
+  status: candidate
