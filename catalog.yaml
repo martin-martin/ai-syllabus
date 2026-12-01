@@ -617,6 +617,7 @@
   picked_on: 2026-12-01
   timestamp: "Section 3.9.4 News Article Generation (PDF page 25, #page=25)"
   quote: "mean human accuracy at detecting articles that were produced by the 175B parameter model was barely above chance at ∼ 52%"
+  issue: 36
 - id: hassabis-nobel-lecture-2024
   title: "Nobel Lecture: Accelerating scientific discovery with AI"
   people: [Demis Hassabis]
