@@ -709,6 +709,10 @@
   date: 2025-04-10
   era: current
   url: https://ysymyth.github.io/The-Second-Half/
-  verified: false
-  verified_note: "Page fetched 2026-12-01; title, author and date April 10, 2025 confirmed."
-  status: candidate
+  verified: true
+  verified_note: "Page fetched 2026-12-02; title, author and date (Written on April 10, 2025) confirmed."
+  status: picked
+  picked_on: 2026-12-02
+  timestamp: "The recipe section (#:~:text=Thinking%2C%20or%20reasoning%2C%20is%20a%20strange)"
+  quote: "Imagine you need to choose one out of two boxes, and there's only one box with $1M and the other one empty. You're expected to earn $500k. Now imagine I add infinite empty boxes. You're expected to earn nothing."
+  issue: 37
