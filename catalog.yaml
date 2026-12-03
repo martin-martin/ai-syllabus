@@ -587,9 +587,12 @@
   date: 2014-09-10
   era: foundational
   url: https://arxiv.org/abs/1409.3215
-  verified: false
-  verified_note: "arXiv page fetched 2026-11-23; title confirmed. Authors and date to confirm when picked."
-  status: candidate
+  verified: true
+  verified_note: "arXiv page and PDF (v3) fetched 2026-12-03; title, authors (Sutskever, Vinyals, Le) and v1 date 2014-09-10 confirmed."
+  status: picked
+  picked_on: 2026-12-03
+  timestamp: "Section 3.3 Reversing the Source Sentences (PDF page 4, #page=4)"
+  quote: "While we do not have a complete explanation to this phenomenon, we believe that it is caused by the introduction of many short term dependencies to the dataset."
 - id: goodfellow-gans
   title: Generative Adversarial Nets
   people: [Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, Yoshua Bengio]
