@@ -703,9 +703,12 @@
   date: 2025-09-10
   era: current
   url: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
-  verified: false
-  verified_note: "Page fetched 2026-12-01; title, author Horace He and date Sep 10, 2025 confirmed (Thinking Machines Lab)."
-  status: candidate
+  verified: true
+  verified_note: "Page fetched 2026-12-04; title, author (Horace He in collaboration with others at Thinking Machines) and date Sep 10, 2025 confirmed."
+  status: picked
+  picked_on: 2026-12-04
+  timestamp: "Batch invariance and determinism section (#batch-invariance-and-determinism)"
+  quote: "From the perspective of an individual user, the other concurrent users are not an “input” to the system but rather a nondeterministic property of the system."
 - id: yao-second-half
   title: The Second Half
   people: [Shunyu Yao]
