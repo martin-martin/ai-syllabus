@@ -709,6 +709,7 @@
   picked_on: 2026-12-04
   timestamp: "Batch invariance and determinism section (#batch-invariance-and-determinism)"
   quote: "From the perspective of an individual user, the other concurrent users are not an “input” to the system but rather a nondeterministic property of the system."
+  issue: 39
 - id: yao-second-half
   title: The Second Half
   people: [Shunyu Yao]
