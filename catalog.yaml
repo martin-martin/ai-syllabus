@@ -420,6 +420,7 @@
   picked_on: 2026-12-07
   timestamp: "Section 5.2 Qualitative Analysis, alignment and long sentences (PDF pages 7-8, #page=7)"
   quote: "However, from there on (underlined), it deviated from the original meaning of the source sentence. For instance, it replaced [based on his status as a health care worker at a hospital] in the source sentence with [en fonction de son état de santé] (“based on his state of health”)."
+  issue: 40
 - id: wei-chain-of-thought
   title: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
   people: [Jason Wei, Denny Zhou]
