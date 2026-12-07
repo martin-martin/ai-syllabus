@@ -415,7 +415,11 @@
   era: foundational
   url: https://arxiv.org/abs/1409.0473
   verified: true
-  status: candidate
+  verified_note: "arXiv page and PDF (v7) fetched 2026-12-07; title, authors (Bahdanau, Cho, Bengio) and v1 date 2014-09-01 confirmed. Published at ICLR 2015."
+  status: picked
+  picked_on: 2026-12-07
+  timestamp: "Section 5.2 Qualitative Analysis, alignment and long sentences (PDF pages 7-8, #page=7)"
+  quote: "However, from there on (underlined), it deviated from the original meaning of the source sentence. For instance, it replaced [based on his status as a health care worker at a hospital] in the source sentence with [en fonction de son état de santé] (“based on his state of health”)."
 - id: wei-chain-of-thought
   title: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
   people: [Jason Wei, Denny Zhou]
@@ -589,11 +593,14 @@
   url: https://arxiv.org/abs/1409.3215
   verified: true
   verified_note: "arXiv page and PDF (v3) fetched 2026-12-03; title, authors (Sutskever, Vinyals, Le) and v1 date 2014-09-10 confirmed."
-  status: picked
+  status: posted
   picked_on: 2026-12-03
   timestamp: "Section 3.3 Reversing the Source Sentences (PDF page 4, #page=4)"
   quote: "While we do not have a complete explanation to this phenomenon, we believe that it is caused by the introduction of many short term dependencies to the dataset."
   issue: 38
+  posted_on: 2026-12-07
+  posted_text: "Ok, long ago in 2014 (almost \"once upon a time\" in AI dev time frames), Ilya Sutskever (later OpenAI co-founder), Oriol Vinyals and Quoc Le trained a LSTM to read an English sentence and another one to write the French translation.\n\nThen they used a small trick (in Section 3.3) where they fed the English sentence in backwards, so the first words of the input and the output end up right next to each other, and some fancy score I don't know enough about (BLEU) apparently went from 25.9 to 30.6.\n\nThey wrote \"While we do not have a complete explanation to this phenomenon, we believe that it is caused by the introduction of many short term dependencies to the dataset.\" https://arxiv.org/pdf/1409.3215#page=4\n\nAttention came along about the same time and made the trick unnecessary pretty quickly.\n\nBut almost ten years later, a paper on teaching small transformers arithmetic found that writing the answer digits in reverse helps a lot too.\nhttps://arxiv.org/abs/2307.03381\n\nSeems like the order you hand things over in still matters (at least sometimes). I wonder if that's something relevant that people are working on?"
+  feedback: "Posted his own reworked version of the 'second try' draft from the issue comments: casual 'once upon a time' opener, openly says he doesn't know BLEU well, added a then-vs-now link to a 2023 paper on reversed digits in transformer arithmetic, ends with a genuine question."
 - id: goodfellow-gans
   title: Generative Adversarial Nets
   people: [Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, Yoshua Bengio]
@@ -705,11 +712,14 @@
   url: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
   verified: true
   verified_note: "Page fetched 2026-12-04; title, author (Horace He in collaboration with others at Thinking Machines) and date Sep 10, 2025 confirmed."
-  status: picked
+  status: posted
   picked_on: 2026-12-04
   timestamp: "Batch invariance and determinism section (#batch-invariance-and-determinism)"
   quote: "From the perspective of an individual user, the other concurrent users are not an “input” to the system but rather a nondeterministic property of the system."
   issue: 39
+  posted_on: 2026-12-05
+  posted_text: "\"From the perspective of an individual user, the other concurrent users are not an “input” to the system but rather a nondeterministic property of the system.\"\n\nHuh?\n\nHorace He (Thinking Machines Lab, previously on the PyTorch team) wrote a post on why LLMs give different answers to the same prompt even at temperature 0. Is that totally outdated already? Temperature? Oh well... I like how it's built up as a teaching piece :)\n\nIt starts with the common explanation that floating-point addition isn't associative, GPUs do lots of things in parallel, so the order of additions changes. Then a short PyTorch snippet runs the same matrix multiplication 1000 times and gets bitwise identical results every time. So that can't be the whole story?\n\nThen what's shown is called \"batch invariance\". A matrix multiplication can give a slightly different result for your row depending on how many other rows are in the batch. And on an inference server, the batch size depends on how many people are sending requests right now. Now here's the quote from earlier: \"From the perspective of an individual user, the other concurrent users are not an “input” to the system but rather a nondeterministic property of the system.\"\n\nHere's the section: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/#batch-invariance-and-determinism\n\n(The post also has a nice small example you can try in a Python REPL: (0.1 + 1e20) - 1e20 gives 0, while 0.1 + (1e20 - 1e20) gives 0.1)"
+  feedback: "Martin shared his text on the issue (no explicit 'posted'; recorded as posted on the comment date, 2026-12-05). Edit of variant C: opens with the quote plus 'Huh?', adds a self-aware aside ('Is that totally outdated already? Temperature? Oh well...'), a smiley, turns 'So that can't be the whole story' into a question, and repeats the quote at the end."
 - id: yao-second-half
   title: The Second Half
   people: [Shunyu Yao]
@@ -724,3 +734,53 @@
   timestamp: "The recipe section (#:~:text=Thinking%2C%20or%20reasoning%2C%20is%20a%20strange)"
   quote: "Imagine you need to choose one out of two boxes, and there's only one box with $1M and the other one empty. You're expected to earn $500k. Now imagine I add infinite empty boxes. You're expected to earn nothing."
   issue: 37
+- id: licklider-man-computer-symbiosis
+  title: Man-Computer Symbiosis
+  people: [J. C. R. Licklider]
+  format: essay
+  date: 1960-03-01
+  era: foundational
+  url: https://groups.csail.mit.edu/medg/people/psz/Licklider.html
+  verified: true
+  verified_note: "Page fetched 2026-12-07; full text with title, author and venue (IRE Transactions on Human Factors in Electronics, HFE-1, March 1960) confirmed."
+  status: candidate
+- id: minsky-steps-toward-ai
+  title: Steps Toward Artificial Intelligence
+  people: [Marvin Minsky]
+  format: paper
+  date: 1961-01-01
+  era: foundational
+  url: https://courses.csail.mit.edu/6.803/pdf/steps.pdf
+  verified: true
+  verified_note: "PDF fetched 2026-12-07; text-searchable, title and author confirmed (Proceedings of the IRE, January 1961)."
+  status: candidate
+- id: olah-carter-augmented-rnns
+  title: Attention and Augmented Recurrent Neural Networks
+  people: [Chris Olah, Shan Carter]
+  format: essay
+  date: 2016-09-08
+  era: foundational
+  url: https://distill.pub/2016/augmented-rnns/
+  verified: true
+  verified_note: "Page fetched 2026-12-07; title and publication date (2016-09-08, Distill) confirmed."
+  status: candidate
+- id: karpathy-recipe-training
+  title: A Recipe for Training Neural Networks
+  people: [Andrej Karpathy]
+  format: blog
+  date: 2019-04-25
+  era: foundational
+  url: http://karpathy.github.io/2019/04/25/recipe/
+  verified: true
+  verified_note: "Page fetched 2026-12-07; title confirmed, date from URL."
+  status: candidate
+- id: schulman-lora-without-regret
+  title: LoRA Without Regret
+  people: [John Schulman]
+  format: blog
+  date: 2025-09-29
+  era: current
+  url: https://thinkingmachines.ai/blog/lora/
+  verified: true
+  verified_note: "Page fetched 2026-12-07; title, author (John Schulman in collaboration with others at Thinking Machines) and date Sep 29, 2025 confirmed."
+  status: candidate

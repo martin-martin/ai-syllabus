@@ -90,6 +90,37 @@ Real posts, for tone and register. Learn from them, don't copy their structure.
 >
 > It's old, but really good!
 
+2026-12-04, Horace He, "Defeating Nondeterminism in LLM Inference" (Thinking Machines Lab, 2025). Edit of draft C (educator's angle): opened with the quote and a one-word "Huh?", added a self-aware aside about temperature, a smiley, turned a statement into a question, and repeated the quote where it comes up in the walk-through. Martin posted (shared on 2026-12-05):
+
+> "From the perspective of an individual user, the other concurrent users are not an “input” to the system but rather a nondeterministic property of the system."
+>
+> Huh?
+>
+> Horace He (Thinking Machines Lab, previously on the PyTorch team) wrote a post on why LLMs give different answers to the same prompt even at temperature 0. Is that totally outdated already? Temperature? Oh well... I like how it's built up as a teaching piece :)
+>
+> It starts with the common explanation that floating-point addition isn't associative, GPUs do lots of things in parallel, so the order of additions changes. Then a short PyTorch snippet runs the same matrix multiplication 1000 times and gets bitwise identical results every time. So that can't be the whole story?
+>
+> Then what's shown is called "batch invariance". A matrix multiplication can give a slightly different result for your row depending on how many other rows are in the batch. And on an inference server, the batch size depends on how many people are sending requests right now. Now here's the quote from earlier: "From the perspective of an individual user, the other concurrent users are not an “input” to the system but rather a nondeterministic property of the system."
+>
+> Here's the section: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/#batch-invariance-and-determinism
+>
+> (The post also has a nice small example you can try in a Python REPL: (0.1 + 1e20) - 1e20 gives 0, while 0.1 + (1e20 - 1e20) gives 0.1)
+
+2026-12-03, Ilya Sutskever, Oriol Vinyals and Quoc Le, seq2seq paper (2014). After two reworks in the issue comments, Martin posted his own version: casual "once upon a time" opener, openly admits not knowing the metric well ("some fancy score I don't know enough about (BLEU)"), adds a then-vs-now link of his own (a 2023 paper on reversed digits in transformer arithmetic) and ends with a genuine question. Martin posted (on 2026-12-07):
+
+> Ok, long ago in 2014 (almost "once upon a time" in AI dev time frames), Ilya Sutskever (later OpenAI co-founder), Oriol Vinyals and Quoc Le trained a LSTM to read an English sentence and another one to write the French translation.
+>
+> Then they used a small trick (in Section 3.3) where they fed the English sentence in backwards, so the first words of the input and the output end up right next to each other, and some fancy score I don't know enough about (BLEU) apparently went from 25.9 to 30.6.
+>
+> They wrote "While we do not have a complete explanation to this phenomenon, we believe that it is caused by the introduction of many short term dependencies to the dataset." https://arxiv.org/pdf/1409.3215#page=4
+>
+> Attention came along about the same time and made the trick unnecessary pretty quickly.
+>
+> But almost ten years later, a paper on teaching small transformers arithmetic found that writing the answer digits in reverse helps a lot too.
+> https://arxiv.org/abs/2307.03381
+>
+> Seems like the order you hand things over in still matters (at least sometimes). I wonder if that's something relevant that people are working on?
+
 ## Additions from review rounds
 
 - 2026-10-17: First drafts were too cute and punchy (forced "fun detail", emoji, fragment hooks). Martin posted a plain retelling instead, but that was right for that piece, not a fixed format.

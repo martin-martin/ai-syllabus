@@ -169,3 +169,19 @@
   why: First author of the GPT-3 paper (2020) at OpenAI, later an Anthropic co-founder.
   era: foundational
   channels: [arXiv]
+- name: Dzmitry Bahdanau
+  why: First author of the 2014 attention paper for neural machine translation (with Kyunghyun Cho and Yoshua Bengio).
+  era: foundational
+  channels: [arXiv]
+- name: J. C. R. Licklider
+  why: Wrote "Man-Computer Symbiosis" (1960); ARPA funder of time-sharing and the ARPANET, early vision of humans and computers thinking together.
+  era: foundational
+  channels: [essays (1960s)]
+- name: Marvin Minsky
+  why: Dartmouth 1956 co-organizer, MIT AI Lab co-founder; "Steps Toward Artificial Intelligence" (1961), Perceptrons (1969).
+  era: foundational
+  channels: [papers, MIT OpenCourseWare "The Society of Mind" lectures]
+- name: John Schulman
+  why: OpenAI co-founder, PPO and TRPO, led ChatGPT post-training; now at Thinking Machines Lab.
+  era: current
+  channels: [thinkingmachines.ai blog, talks, podcasts]
