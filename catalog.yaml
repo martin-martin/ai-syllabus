@@ -707,6 +707,7 @@
   picked_on: 2026-12-08
   timestamp: "section 'The problem is that LLMs follow instructions in content' (#the-problem-is-that-llms-follow-instructions-in-content)"
   quote: "LLMs are unable to reliably distinguish the importance of instructions based on where they came from. Everything eventually gets glued together into a sequence of tokens and fed to the model."
+  issue: 41
 - id: he-defeating-nondeterminism
   title: Defeating Nondeterminism in LLM Inference
   people: [Horace He]
