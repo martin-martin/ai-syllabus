@@ -703,11 +703,14 @@
   url: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
   verified: true
   verified_note: "Page fetched 2026-12-08; title, author (Simon Willison) and date (16th June 2025) confirmed."
-  status: picked
+  status: posted
   picked_on: 2026-12-08
   timestamp: "section 'The problem is that LLMs follow instructions in content' (#the-problem-is-that-llms-follow-instructions-in-content)"
   quote: "LLMs are unable to reliably distinguish the importance of instructions based on where they came from. Everything eventually gets glued together into a sequence of tokens and fed to the model."
   issue: 41
+  posted_on: 2026-12-08
+  posted_text: "\"LLMs are unable to reliably distinguish the importance of instructions based on where they came from. Everything eventually gets glued together into a sequence of tokens and fed to the model.\"\n\nSimon Willison (needs no intro? 🚲) on prompt injection by the means of why agents that read your email could be talked into forwarding it: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/#the-problem-is-that-llms-follow-instructions-in-content"
+  feedback: "Martin shared his posted text on the issue (2026-12-08). Light edit of variant A: quote on its own line, replaced the 'co-creator of Django' parenthetical with a playful '(needs no intro? 🚲)', and added 'on prompt injection by the means of'."
 - id: he-defeating-nondeterminism
   title: Defeating Nondeterminism in LLM Inference
   people: [Horace He]
@@ -747,8 +750,12 @@
   era: foundational
   url: https://groups.csail.mit.edu/medg/people/psz/Licklider.html
   verified: true
-  verified_note: "Page fetched 2026-12-07; full text with title, author and venue (IRE Transactions on Human Factors in Electronics, HFE-1, March 1960) confirmed."
-  status: candidate
+  verified_note: "Page fetched 2026-12-09; full text with title, author and venue (IRE Transactions on Human Factors in Electronics, HFE-1, pages 4-11, March 1960) confirmed."
+  status: picked
+  picked_on: 2026-12-09
+  timestamp: "section 3.1 time-and-motion analysis (#:~:text=About%2085%20per%20cent)"
+  quote: "About 85 per cent of my \"thinking\" time was spent getting into a position to think, to make a decision, to learn something I needed to know. Much more time went into finding or obtaining information than into digesting it."
+  issue: 42
 - id: minsky-steps-toward-ai
   title: Steps Toward Artificial Intelligence
   people: [Marvin Minsky]

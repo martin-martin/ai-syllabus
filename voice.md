@@ -121,6 +121,12 @@ Real posts, for tone and register. Learn from them, don't copy their structure.
 >
 > Seems like the order you hand things over in still matters (at least sometimes). I wonder if that's something relevant that people are working on?
 
+2026-12-08, Simon Willison, "The lethal trifecta for AI agents" (2025). Light edit of draft A (short, quote-led): quote on its own line, swapped the "co-creator of Django" role for a playful "(needs no intro? 🚲)", and named the topic ("on prompt injection"). Martin posted:
+
+> "LLMs are unable to reliably distinguish the importance of instructions based on where they came from. Everything eventually gets glued together into a sequence of tokens and fed to the model."
+>
+> Simon Willison (needs no intro? 🚲) on prompt injection by the means of why agents that read your email could be talked into forwarding it: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/#the-problem-is-that-llms-follow-instructions-in-content
+
 ## Additions from review rounds
 
 - 2026-10-17: First drafts were too cute and punchy (forced "fun detail", emoji, fragment hooks). Martin posted a plain retelling instead, but that was right for that piece, not a fixed format.
