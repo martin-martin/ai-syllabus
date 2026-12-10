@@ -573,8 +573,12 @@
   era: current
   url: https://transformer-circuits.pub/2025/introspection/index.html
   verified: true
-  verified_note: "Page fetched 2026-11-13; title, author (Jack Lindsey, Anthropic) and date (October 29, 2025) confirmed."
-  status: candidate
+  verified_note: "Page fetched 2026-11-13 and again 2026-12-10; title, author (Jack Lindsey, Anthropic) and date (October 29th, 2025) confirmed."
+  status: picked
+  picked_on: 2026-12-10
+  timestamp: "section 'Distinguishing Intended from Unintended Outputs via Introspection' (#prefill)"
+  quote: "Interestingly, when it does so, it confabulates an explanation for why the injected concept came to mind."
+  issue: 43
 - id: anthropic-agentic-misalignment
   title: "Agentic misalignment: LLMs as insider threats"
   people: [Aengus Lynch, et al. (Anthropic)]
