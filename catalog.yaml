@@ -796,6 +796,7 @@
   picked_on: 2026-12-11
   timestamp: "section '2) Neural net training fails silently' (#2-neural-net-training-fails-silently)"
   quote: "Therefore, your misconfigured neural net will throw exceptions only if you’re lucky; Most of the time it will train but silently work a bit worse."
+  issue: 44
 - id: schulman-lora-without-regret
   title: LoRA Without Regret
   people: [John Schulman]
