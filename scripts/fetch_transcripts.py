@@ -48,18 +48,33 @@ def vtt_to_text(vtt: str) -> str:
     return "\n".join(lines) + "\n"
 
 
+# Tried in order. YouTube's auto "en" track can be a machine translation of
+# another language's captions; "en-orig" is the speech recognized as spoken.
+SUB_ATTEMPTS = [
+    ("--write-subs", "en"),          # manual English subtitles
+    ("--write-auto-subs", "en-orig"),  # auto captions in the original language
+    ("--write-auto-subs", "en"),     # last resort, may be auto-translated
+]
+
+
 def download_vtt(video_id: str, workdir: Path) -> Path | None:
-    """Download English subtitles (manual preferred, auto as fallback) with yt-dlp."""
-    cmd = [
-        "uvx", "yt-dlp", "--skip-download", "--write-subs", "--write-auto-subs",
-        "--sub-langs", "en", "--sub-format", "vtt", "-o", str(workdir / "%(id)s"),
-        f"https://www.youtube.com/watch?v={video_id}",
-    ]
-    result = subprocess.run(cmd, capture_output=True, text=True)
-    vtt = next(workdir.glob(f"{video_id}*.vtt"), None)
-    if vtt is None:
-        log.warning("No subtitles for %s: %s", video_id, result.stderr.strip()[-300:])
-    return vtt
+    """Download English subtitles with yt-dlp, preferring manual, then original-language auto."""
+    stderr = ""
+    for i, (flag, lang) in enumerate(SUB_ATTEMPTS):
+        if i:
+            time.sleep(PAUSE_SECONDS)
+        cmd = [
+            "uvx", "yt-dlp", "--skip-download", flag,
+            "--sub-langs", lang, "--sub-format", "vtt", "-o", str(workdir / "%(id)s"),
+            f"https://www.youtube.com/watch?v={video_id}",
+        ]
+        stderr = subprocess.run(cmd, capture_output=True, text=True).stderr
+        vtt = workdir / f"{video_id}.{lang}.vtt"
+        if vtt.exists():
+            log.info("Using %s %s for %s", flag, lang, video_id)
+            return vtt
+    log.warning("No subtitles for %s: %s", video_id, stderr.strip()[-300:])
+    return None
 
 
 def git(repo: Path, *args: str) -> str:
