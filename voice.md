@@ -127,6 +127,22 @@ Real posts, for tone and register. Learn from them, don't copy their structure.
 >
 > Simon Willison (needs no intro? 🚲) on prompt injection by the means of why agents that read your email could be talked into forwarding it: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/#the-problem-is-that-llms-follow-instructions-in-content
 
+2026-12-10, Jack Lindsey, "Emergent Introspective Awareness in Large Language Models" (Anthropic, 2025). Edit of draft C (longer, connecting to the earlier Anthropic post): added a self-aware aside on timing ("so pretty old already by current speed standards"), a plain statement of his own interest with a smiley, a follow-up question ("Or at least wasn't in 2025?") and a pointer to another researcher (Cameron Berg), "Anyways, here's the section" before the link, and ended with an emoji instead of a parenthetical. Martin posted:
+
+> A while ago I shared Anthropic's post where Claude explains how it added 36+59 with the school method (carry the 1), while inside it was doing something else entirely.
+>
+> A newer paper by Jack Lindsey (Anthropic, October 2025, so pretty old already by current speed standards) asks whether models can notice anything about their internal states. I find this area of research super interesting :)
+>
+> So in this paper, they ask Claude which word comes to mind after reading a sentence, but force the answer to be something random, like "bread". Then they ask whether it meant to say that. Usually it says no, and that it was an accident.
+>
+> But then they repeat it, after first injecting a "bread" pattern directly into the model's activations, before the forced answer. Now Claude often says yes, it meant to say bread. And in the paper's words, "it confabulates an explanation for why the injected concept came to mind." Injecting the same pattern after the answer doesn't have this effect, so it seems the model looks back at what it was "planning" to say.
+>
+> The paper is upfront that "failures of introspection remain the norm", so this is far from reliable self-knowledge. Or at least wasn't in 2025? Cameron Berg also does some interesting research into this.
+>
+> Anyways, here's the section: https://transformer-circuits.pub/2025/introspection/index.html#prefill
+>
+> And once more, the made-up explanation after the fact sounds a bit familiar to how people do this, too 🤐
+
 ## Additions from review rounds
 
 - 2026-10-17: First drafts were too cute and punchy (forced "fun detail", emoji, fragment hooks). Martin posted a plain retelling instead, but that was right for that piece, not a fixed format.
