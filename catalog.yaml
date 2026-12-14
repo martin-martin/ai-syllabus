@@ -309,8 +309,8 @@
   picked_on: 2026-12-14
   timestamp: "page 5, section Planning and Reasoning (#page=5)"
   quote: "Without this grounding, an agent, no matter how sophisticated, will become an echo chamber of existing human knowledge."
-- id: anthropic-tracing-thoughts
   issue: 45
+- id: anthropic-tracing-thoughts
   title: Tracing the thoughts of a large language model
   people: [Anthropic interpretability team]
   format: blog
