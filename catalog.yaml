@@ -185,6 +185,8 @@
   date: 2024-12-13
   era: current
   url: https://neurips.cc/virtual/2024/test-of-time/105032
+  alt_url: https://www.youtube.com/watch?v=1yvBqasHLZs
+  alt_url_note: "Third-party YouTube upload (oEmbed title confirmed 2026-12-14), added so the transcript script can fetch it."
   verified: false
   status: candidate
 - id: karpathy-software-changing-again
@@ -298,12 +300,15 @@
   title: Welcome to the Era of Experience
   people: [David Silver, Richard Sutton]
   format: paper
-  date: 2025-04-01
+  date: 2025-04-10
   era: current
   url: https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf
   verified: true
-  note: "Title and authors confirmed from PDF; publication date (April 2025) not printed in the PDF, from memory."
-  status: candidate
+  note: "Title and authors confirmed from PDF (2026-12-14); date not printed in the PDF, taken from PDF metadata (created 2025-04-10). Preprint of a chapter for the MIT Press book Designing an Intelligence."
+  status: picked
+  picked_on: 2026-12-14
+  timestamp: "page 5, section Planning and Reasoning (#page=5)"
+  quote: "Without this grounding, an agent, no matter how sophisticated, will become an echo chamber of existing human knowledge."
 - id: anthropic-tracing-thoughts
   title: Tracing the thoughts of a large language model
   people: [Anthropic interpretability team]

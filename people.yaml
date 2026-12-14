@@ -33,6 +33,10 @@
   why: RL co-founder with Sutton; Turing Award 2024.
   era: foundational
   channels: [RL textbook, talks]
+- name: David Silver
+  why: Led AlphaGo/AlphaZero at DeepMind; classic UCL RL lecture course; co-author of "Welcome to the Era of Experience" with Sutton.
+  era: both
+  channels: [DeepMind papers, UCL RL course (YouTube), talks]
 - name: Jürgen Schmidhuber
   why: LSTM (with Hochreiter), early deep learning history.
   era: foundational
