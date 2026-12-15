@@ -193,6 +193,7 @@
   picked_on: 2026-12-15
   timestamp: "07:56"
   quote: "You could even say, you can even go as far as to say that data is the fossil fuel of AI. It was like created somehow, and now we use it, and we've achieved peak data, and there'll be no more."
+  issue: 46
 - id: karpathy-software-changing-again
   title: "Software Is Changing (Again)"
   people: [Andrej Karpathy]
