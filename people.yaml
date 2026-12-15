@@ -189,3 +189,7 @@
   why: OpenAI co-founder, PPO and TRPO, led ChatGPT post-training; now at Thinking Machines Lab.
   era: current
   channels: [thinkingmachines.ai blog, talks, podcasts]
+- name: Tatsunori Hashimoto
+  why: Stanford professor; co-teaches CS336 "Language Modeling from Scratch" with Percy Liang, a full course on building LLMs end to end.
+  era: current
+  channels: [Stanford Online (CS336 lectures on YouTube)]

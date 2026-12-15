@@ -187,8 +187,12 @@
   url: https://neurips.cc/virtual/2024/test-of-time/105032
   alt_url: https://www.youtube.com/watch?v=1yvBqasHLZs
   alt_url_note: "Third-party YouTube upload (oEmbed title confirmed 2026-12-14), added so the transcript script can fetch it."
-  verified: false
-  status: candidate
+  verified: true
+  verified_note: "2026-12-15: NeurIPS page lists the Test of Time session with the seq2seq paper (no date shown on page); YouTube oEmbed title 'Ilya Sutskever: \"Sequence to sequence learning with neural networks: what a decade\"' (uploader João Tomé); date Dec 13, 2024 (Vancouver) confirmed via press coverage (Reuters syndication, The Decoder)."
+  status: picked
+  picked_on: 2026-12-15
+  timestamp: "07:56"
+  quote: "You could even say, you can even go as far as to say that data is the fossil fuel of AI. It was like created somehow, and now we use it, and we've achieved peak data, and there'll be no more."
 - id: karpathy-software-changing-again
   title: "Software Is Changing (Again)"
   people: [Andrej Karpathy]
@@ -812,4 +816,54 @@
   url: https://thinkingmachines.ai/blog/lora/
   verified: true
   verified_note: "Page fetched 2026-12-07; title, author (John Schulman in collaboration with others at Thinking Machines) and date Sep 29, 2025 confirmed."
+  status: candidate
+- id: feifei-li-ted-2015
+  title: How we teach computers to understand pictures
+  people: [Fei-Fei Li]
+  format: talk
+  date: 2015-03
+  era: foundational
+  url: https://www.youtube.com/watch?v=40riCqvRoMs
+  verified: false
+  verified_note: "2026-12-15: YouTube oEmbed confirms title, speaker and channel (TED). TED 2015; exact date not yet confirmed. ImageNet origin story from the person who built it."
+  status: candidate
+- id: lecun-convnet-demo-1989
+  title: Convolutional Network Demo from 1989
+  people: [Yann LeCun]
+  format: video
+  date: 1989
+  era: foundational
+  url: https://www.youtube.com/watch?v=FwFduRA_L6Q
+  verified: false
+  verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Yann LeCun). Short historical demo of LeNet reading handwritten digits at Bell Labs; may have little speech, check the description and transcript."
+  status: candidate
+- id: hinton-romanes-lecture-2024
+  title: "Will digital intelligence replace biological intelligence? (Romanes Lecture)"
+  people: [Geoffrey Hinton]
+  format: lecture
+  date: 2024-02
+  era: current
+  url: https://www.youtube.com/watch?v=N1TEjTeQeg0
+  verified: false
+  verified_note: "2026-12-15: YouTube oEmbed confirms title, speaker and channel (University of Oxford). Delivered February 2024; exact date not yet confirmed."
+  status: candidate
+- id: stanford-cs336-lecture-1-2025
+  title: "Stanford CS336 Language Modeling from Scratch, Lecture 1: Overview and Tokenization"
+  people: [Percy Liang, Tatsunori Hashimoto]
+  format: lecture
+  date: 2025-04
+  era: current
+  url: https://www.youtube.com/watch?v=SQ3fZ1sAqXI
+  verified: false
+  verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Stanford Online), Spring 2025. Check which instructor speaks in lecture 1 before picking."
+  status: candidate
+- id: lex-fridman-lecun-416
+  title: "Yann LeCun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI (Lex Fridman Podcast #416)"
+  people: [Yann LeCun, Lex Fridman]
+  format: podcast
+  date: 2024-03
+  era: current
+  url: https://www.youtube.com/watch?v=5t1vTLU7s40
+  verified: false
+  verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Lex Fridman). LeCun's case against LLMs as a path to human-level AI; pairs with the Sutton interview."
   status: candidate
