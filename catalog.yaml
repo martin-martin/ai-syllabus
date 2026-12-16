@@ -831,6 +831,7 @@
   picked_on: 2026-12-16
   timestamp: "05:44"
   quote: "If you consider a child's eyes as a pair of biological cameras, they take one picture about every 200 milliseconds, the average time an eye movement is made. So by age three, a child would have seen hundreds of millions of pictures of the real world. That's a lot of training examples."
+  issue: 47
 - id: lecun-convnet-demo-1989
   title: Convolutional Network Demo from 1989
   people: [Yann LeCun]
