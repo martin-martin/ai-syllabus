@@ -822,12 +822,15 @@
   title: How we teach computers to understand pictures
   people: [Fei-Fei Li]
   format: talk
-  date: 2015-03
+  date: 2015-03-17
   era: foundational
   url: https://www.youtube.com/watch?v=40riCqvRoMs
-  verified: false
-  verified_note: "2026-12-15: YouTube oEmbed confirms title, speaker and channel (TED). TED 2015; exact date not yet confirmed. ImageNet origin story from the person who built it."
-  status: candidate
+  verified: true
+  verified_note: "2026-12-16: YouTube oEmbed confirms title, speaker and channel (TED); ted.com gives recordedOn 2015-03-17 (published 2015-03-23). ImageNet origin story from the person who built it."
+  status: picked
+  picked_on: 2026-12-16
+  timestamp: "05:44"
+  quote: "If you consider a child's eyes as a pair of biological cameras, they take one picture about every 200 milliseconds, the average time an eye movement is made. So by age three, a child would have seen hundreds of millions of pictures of the real world. That's a lot of training examples."
 - id: lecun-convnet-demo-1989
   title: Convolutional Network Demo from 1989
   people: [Yann LeCun]
