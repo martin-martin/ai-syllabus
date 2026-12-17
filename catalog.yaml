@@ -859,9 +859,12 @@
   date: 2025-04
   era: current
   url: https://www.youtube.com/watch?v=SQ3fZ1sAqXI
-  verified: false
-  verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Stanford Online), Spring 2025. Check which instructor speaks in lecture 1 before picking."
-  status: candidate
+  verified: true
+  verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Stanford Online), Spring 2025. 2026-12-17: rechecked oEmbed; Percy Liang gives lecture 1 (introduces himself at 00:14). Prefetched captions look machine-translated."
+  status: picked
+  picked_on: 2026-12-17
+  timestamp: "08:44"
+  quote: "I think the correct interpretation is that algorithms at scale are what matter."
 - id: lex-fridman-lecun-416
   title: "Yann LeCun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI (Lex Fridman Podcast #416)"
   people: [Yann LeCun, Lex Fridman]
