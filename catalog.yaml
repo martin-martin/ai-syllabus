@@ -865,6 +865,7 @@
   picked_on: 2026-12-17
   timestamp: "08:44"
   quote: "I think the correct interpretation is that algorithms at scale are what matter."
+  issue: 48
 - id: lex-fridman-lecun-416
   title: "Yann LeCun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI (Lex Fridman Podcast #416)"
   people: [Yann LeCun, Lex Fridman]
