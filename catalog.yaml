@@ -797,6 +797,7 @@
   picked_on: 2026-12-18
   timestamp: "The Big Picture (#:~:text=The%20Big%20Picture)"
   quote: "Reinforcement learning has us take a single path, and try to learn from that. Attention takes every direction at a fork, and then merges the paths back together."
+  issue: 49
 - id: karpathy-recipe-training
   title: A Recipe for Training Neural Networks
   people: [Andrej Karpathy]
