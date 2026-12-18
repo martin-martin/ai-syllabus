@@ -792,8 +792,11 @@
   era: foundational
   url: https://distill.pub/2016/augmented-rnns/
   verified: true
-  verified_note: "Page fetched 2026-12-07; title and publication date (2016-09-08, Distill) confirmed."
-  status: candidate
+  verified_note: "Page fetched 2026-12-07; title and publication date (2016-09-08, Distill) confirmed. Rechecked 2026-12-18: authors Chris Olah and Shan Carter (Google Brain), DOI 10.23915/distill.00001."
+  status: picked
+  picked_on: 2026-12-18
+  timestamp: "The Big Picture (#:~:text=The%20Big%20Picture)"
+  quote: "Reinforcement learning has us take a single path, and try to learn from that. Attention takes every direction at a fork, and then merges the paths back together."
 - id: karpathy-recipe-training
   title: A Recipe for Training Neural Networks
   people: [Andrej Karpathy]
