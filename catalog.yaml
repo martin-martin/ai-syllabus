@@ -791,6 +791,7 @@
   picked_on: 2026-12-22
   timestamp: "Section III-D, PDF page 13 (#page=13), journal pp. 20-21"
   quote: "But in the course of play, each ultimate success (or failure) is associated with a vast number of internal decisions. If the run is successful, how can we assign credit for the success among the multitude of decisions?"
+  issue: 51
 - id: olah-carter-augmented-rnns
   title: Attention and Augmented Recurrent Neural Networks
   people: [Chris Olah, Shan Carter]
