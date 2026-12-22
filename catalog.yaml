@@ -786,8 +786,11 @@
   era: foundational
   url: https://courses.csail.mit.edu/6.803/pdf/steps.pdf
   verified: true
-  verified_note: "PDF fetched 2026-12-07; text-searchable, title and author confirmed (Proceedings of the IRE, January 1961)."
-  status: candidate
+  verified_note: "PDF fetched 2026-12-07; text-searchable, title and author confirmed (Proceedings of the IRE, January 1961). Rechecked 2026-12-22: quotes verified against rendered page images (OCR text is noisy)."
+  status: picked
+  picked_on: 2026-12-22
+  timestamp: "Section III-D, PDF page 13 (#page=13), journal pp. 20-21"
+  quote: "But in the course of play, each ultimate success (or failure) is associated with a vast number of internal decisions. If the run is successful, how can we assign credit for the success among the multitude of decisions?"
 - id: olah-carter-augmented-rnns
   title: Attention and Augmented Recurrent Neural Networks
   people: [Chris Olah, Shan Carter]
@@ -883,4 +886,34 @@
   url: https://www.youtube.com/watch?v=5t1vTLU7s40
   verified: false
   verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Lex Fridman). LeCun's case against LLMs as a path to human-level AI; pairs with the Sutton interview."
+  status: candidate
+- id: sutton-td-1988
+  title: Learning to Predict by the Methods of Temporal Differences
+  people: [Richard Sutton]
+  format: paper
+  date: 1988-08-01
+  era: foundational
+  url: http://incompleteideas.net/papers/sutton-88-with-erratum.pdf
+  verified: true
+  verified_note: "PDF fetched 2026-12-22; title, author and venue (Machine Learning 3:9-44, 1988) confirmed. Section 6.1 discusses Samuel's checker player as the earliest TD method. Month not confirmed."
+  status: candidate
+- id: anthropic-constitutional-ai
+  title: "Constitutional AI: Harmlessness from AI Feedback"
+  people: [Yuntao Bai, et al. (Anthropic)]
+  format: paper
+  date: 2022-12-15
+  era: foundational
+  url: https://arxiv.org/abs/2212.08073
+  verified: false
+  verified_note: "arXiv abs page fetched 2026-12-22; title and first author confirmed. Date taken from arXiv ID, recheck before picking."
+  status: candidate
+- id: deepmind-alphaevolve
+  title: "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms"
+  people: [AlphaEvolve team (Google DeepMind)]
+  format: blog
+  date: 2025-05-14
+  era: current
+  url: https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+  verified: true
+  verified_note: "Page fetched 2026-12-22; title, author line (AlphaEvolve team) and date (May 14, 2025) confirmed."
   status: candidate
