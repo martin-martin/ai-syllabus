@@ -882,12 +882,15 @@
   title: "Yann LeCun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI (Lex Fridman Podcast #416)"
   people: [Yann LeCun, Lex Fridman]
   format: podcast
-  date: 2024-03
+  date: 2024-03-07
   era: current
   url: https://www.youtube.com/watch?v=5t1vTLU7s40
-  verified: false
-  verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Lex Fridman). LeCun's case against LLMs as a path to human-level AI; pairs with the Sutton interview."
-  status: candidate
+  verified: true
+  verified_note: "2026-12-15: YouTube oEmbed confirms title and channel (Lex Fridman). LeCun's case against LLMs as a path to human-level AI; pairs with the Sutton interview. 2026-12-23: date March 7, 2024 confirmed on lexfridman.com/yann-lecun-3/."
+  status: picked
+  picked_on: 2026-12-23
+  timestamp: "04:07"
+  quote: "through sensory input we see a lot more information than we do through language and that despite our intuition most of what we learn and most of our knowledge is through our observation and interaction with the real world not through language"
 - id: sutton-td-1988
   title: Learning to Predict by the Methods of Temporal Differences
   people: [Richard Sutton]
