@@ -891,6 +891,7 @@
   picked_on: 2026-12-23
   timestamp: "04:07"
   quote: "through sensory input we see a lot more information than we do through language and that despite our intuition most of what we learn and most of our knowledge is through our observation and interaction with the real world not through language"
+  issue: 52
 - id: sutton-td-1988
   title: Learning to Predict by the Methods of Temporal Differences
   people: [Richard Sutton]
