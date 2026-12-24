@@ -272,6 +272,7 @@
   picked_on: 2026-12-24
   timestamp: "Section 8 Discussion (#page=18)"
   quote: "Our results strongly suggest that larger models will continue to perform better, and will also be much more sample efficient than has been previously appreciated. Big models may be more important than big data."
+  issue: 53
 - id: dwarkesh-sutton-2025
   title: "Richard Sutton – Father of RL thinks LLMs are a dead end"
   people: [Richard Sutton]
