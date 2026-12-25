@@ -872,6 +872,7 @@
   picked_on: 2026-12-25
   timestamp: "13:39"
   quote: "It's a dirty trick, I think, because that's not at all how LLMs predict the next word. They turn words into features, they make these features interact, and from those feature interactions they predict the features of the next word."
+  issue: 54
 - id: stanford-cs336-lecture-1-2025
   title: "Stanford CS336 Language Modeling from Scratch, Lecture 1: Overview and Tokenization"
   people: [Percy Liang, Tatsunori Hashimoto]
