@@ -863,12 +863,15 @@
   title: "Will digital intelligence replace biological intelligence? (Romanes Lecture)"
   people: [Geoffrey Hinton]
   format: lecture
-  date: 2024-02
+  date: 2024-02-19
   era: current
   url: https://www.youtube.com/watch?v=N1TEjTeQeg0
-  verified: false
-  verified_note: "2026-12-15: YouTube oEmbed confirms title, speaker and channel (University of Oxford). Delivered February 2024; exact date not yet confirmed."
-  status: candidate
+  verified: true
+  verified_note: "2026-12-15: YouTube oEmbed confirms title, speaker and channel (University of Oxford). 2026-12-25: Oxford event/news pages confirm Monday 19 February 2024, Sheldonian Theatre."
+  status: picked
+  picked_on: 2026-12-25
+  timestamp: "13:39"
+  quote: "It's a dirty trick, I think, because that's not at all how LLMs predict the next word. They turn words into features, they make these features interact, and from those feature interactions they predict the features of the next word."
 - id: stanford-cs336-lecture-1-2025
   title: "Stanford CS336 Language Modeling from Scratch, Lecture 1: Overview and Tokenization"
   people: [Percy Liang, Tatsunori Hashimoto]
